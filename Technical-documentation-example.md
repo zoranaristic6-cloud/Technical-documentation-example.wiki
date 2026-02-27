@@ -13,7 +13,7 @@ Here is my content.
 | Closed | Final documentation
 
 Business analyst chart
-![alt](url)
+![Business analyst](businessanalysisprocessflow1.webp)
 
 
 
